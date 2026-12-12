@@ -49,5 +49,5 @@ EN cada push o pull request a main:
   2. instalar Python 3.11
   3. instalar dependencias (pip install -r requirements-dev.txt)
   4. ejecutar las pruebas (pytest)
-  5. si alguna falla, el push queda en rojo
+  5. si alguna falla, el push queda en color rojo
 ```
