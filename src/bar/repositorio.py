@@ -1,6 +1,6 @@
 """Patrón Repository: oculta cómo y dónde se guardan los pedidos.
 
-Hoy es en memoria; mañana podría ser SQLite o una API sin tocar el servicio.
+Hoy es en memoria; mañana podría ser SQLite o una API sin tocar o afectar el servicio.
 """
 from __future__ import annotations
 

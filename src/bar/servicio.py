@@ -1,4 +1,4 @@
-"""PedidoService: orquesta crear pedido, calcular total y notificar.
+"""PedidoService: dirige crear pedido, calcular total y notificar.
 
 SRP: coordina; no calcula descuentos (Promocion), no guarda (Repository) y
 no envía mensajes (Notificador). DIP: recibe todo por el constructor.

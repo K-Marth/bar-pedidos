@@ -1,4 +1,4 @@
-"""Demo rápida: python src/demo.py"""
+"""Prueba la demo de forma rápida haciendo lo siguiente: python src/demo.py"""
 from decimal import Decimal
 
 from bar.modelos import EstadoPedido, ItemPedido, Producto

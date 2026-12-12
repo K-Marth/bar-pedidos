@@ -1,13 +1,13 @@
 # Bar universitario: módulo de pedidos
 
-Módulo central para que los estudiantes hagan pedidos desde el celular y los retiren sin fila: **crear pedido**, **calcular el total con promociones** y **notificar cuando esté listo**.
+Módulo central para que los estudiantes hagan pedidos desde el celular y los retiren sin incovenientes: **crear pedido**, **calcular el total con promociones** y **notificar cuando esté listo**.
 
 ## Cómo ejecutarlo
 
 ```bash
-pip install -r requirements-dev.txt
-pytest -q                       # 12 pruebas
-PYTHONPATH=src python src/demo.py
+pip install -r requirements-dev.txt # INSTALACION DE DEPENDENCIAS
+pytest -q                       # EJECUTAR PRUEBAS UNITARIAS
+PYTHONPATH=src python src/demo.py # PROBAR LA DEMO
 ```
 
 ## Estructura
