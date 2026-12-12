@@ -1,0 +1,32 @@
+name: CI
+
+# Pseudocódigo del pipeline:
+#   EN cada push o pull request a main:
+#     1. descargar el código
+#     2. instalar Python 3.11
+#     3. instalar dependencias (pip install -r requirements-dev.txt)
+#     4. ejecutar las pruebas (pytest)
+#     5. si alguna falla, el push queda en rojo
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Instalar dependencias
+        run: pip install -r requirements-dev.txt
+
+      - name: Ejecutar pruebas
+        run: pytest -q
